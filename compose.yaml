@@ -1,0 +1,28 @@
+name: corrector-portfolio
+
+services:
+  corrector:
+    build: .
+    image: corrector-portfolio:local
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        format: raw
+    environment:
+      APP_BASE_PATH: /corrector
+      DATABASE_PATH: /app/data/corrector.sqlite3
+    ports:
+      - "127.0.0.1:8103:8000"
+    volumes:
+      - corrector_data:/app/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp:size=64m
+    mem_limit: 1g
+    cpus: 2.0
+
+volumes:
+  corrector_data:

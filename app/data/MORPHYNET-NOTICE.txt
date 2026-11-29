@@ -1,0 +1,29 @@
+MorphyNet Russian derivational dictionary (adapted data)
+
+Authors: Khuyagbaatar Batsuren, Gábor Bella, Fausto Giunchiglia.
+MorphyNet: a Large Multilingual Database of Derivational and Inflectional
+Morphology. Proceedings of SIGMORPHON 2021, pages 39–48.
+Paper: https://aclanthology.org/2021.sigmorphon-1.5/
+Source: https://github.com/kbatsuren/MorphyNet
+Pinned source revision: 757ca34fd13299e151a2da29f37326c737b02b5f
+Underlying sources: Wiktionary (see upstream README).
+
+The dataset app/data/morphynet_ru.json is an adaptation of the Russian
+MorphyNet derivational v1 TSV and remains licensed under Creative Commons
+Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0).
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Legal code: https://creativecommons.org/licenses/by-sa/3.0/legalcode
+
+Changes: normalized case; restricted entries to supported Russian spelling;
+removed false or historical bridges listed in root_curation_ru.json;
+converted the remaining derivational links into connected families.
+Reproduce with scripts/build_root_dictionary.py. The pinned URL and original
+SHA-256 are included in the generated dataset and the build script.
+
+Additional reviewed project families in root_families.json are independent
+supplements and are combined at runtime. Homonyms and vocabulary absent from
+these dictionaries can still cause false positives or omissions. This is a
+derivational resource, not a complete context-sensitive root analyzer.
+
+No endorsement by the resource authors is implied. The data license does not
+apply to unrelated application code or to users' submitted text.

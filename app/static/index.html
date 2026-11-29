@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корпоративный корректор</title>
+  <link rel="stylesheet" href="./static/style.css">
+  <link rel="stylesheet" href="./rules.css">
+  <script src="./static/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section id="login-view" class="login-view">
+      <div class="login-card">
+        <div class="brand">Корпоративный корректор</div>
+        <h1>Личный кабинет</h1>
+        <form id="login-form">
+          <label for="username">Логин</label>
+          <input id="username" name="username" autocomplete="username" required maxlength="100">
+          <label for="password">Пароль</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="1024">
+          <button type="submit" id="login-button">Войти</button>
+          <p id="login-status" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section id="editor-view" class="editor-view" hidden>
+      <header>
+        <h1>Корпоративный корректор</h1>
+        <button id="logout" class="quiet" type="button">Выйти</button>
+      </header>
+      <div class="panels">
+        <section class="panel">
+          <label for="source">Ваш текст</label>
+          <textarea id="source" spellcheck="false" placeholder="Введите или вставьте текст на русском или английском языке…" maxlength="20000"></textarea>
+        </section>
+        <section class="panel">
+          <div id="result-label" class="panel-label">Результат проверки</div>
+          <div id="result" class="result" role="region" aria-labelledby="result-label"></div>
+        </section>
+      </div>
+      <div class="actions">
+        <button id="check" type="button">Проверить</button>
+        <span id="counter" class="counter">0 / 20,000</span>
+      </div>
+      <p id="check-status" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>

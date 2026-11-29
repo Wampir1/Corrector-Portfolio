@@ -1,0 +1,17 @@
+.venv/
+.tmp/
+.env
+.env.*
+!.env.example
+.deploy.env
+.secrets/
+/data/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+*.tmp
+*.sqlite*
+node_modules/
+playwright-report/
+test-results/

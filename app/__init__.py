@@ -1,0 +1,1 @@
+"""Corporate Russian text checker."""

@@ -1,0 +1,2 @@
+# Tested exact versions, including the Russian model and its verified hash.
+-r requirements.lock.txt
