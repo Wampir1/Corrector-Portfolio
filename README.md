@@ -20,7 +20,7 @@ You need Docker with Compose. The initial image build downloads pinned dependenc
    docker compose run --rm --no-deps --entrypoint python corrector -c "from getpass import getpass; from app.auth import hash_password; print(hash_password(getpass('Local password: ')))"
    ```
 
-3. Paste the generated hash after `APP_PASSWORD_HASH=` in `.env`, then run `docker compose up -d`.
+3. In `.env`, put the generated hash inside single quotes as `APP_PASSWORD_HASH='paste-hash-here'`, then run `docker compose up -d`.
 4. Open [the local editor](http://127.0.0.1:8103/corrector/) and sign in as `corrector` with the password you entered. Paste the sample below into **Ваш текст**, then click **Проверить**.
 
    ```text
